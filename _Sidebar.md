@@ -19,9 +19,8 @@
 ## HBV GLUE Project Family
 
 1. **[[Core Project]]**
-3. **[[Genome Features]]**
-4. **[[Sequence Data]]**
-5. **[[Phylogenetic Trees]]**
+2. **[[NCBI Extension]]**
+3. **[[Drug Resistance Extension]]**
 
 ## Usage
 
@@ -32,3 +31,12 @@
 ## Web UI
 
 1. **[About the Web Version](https://github.com/giffordlabcvr/HBV-GLUE/wiki/HBV%E2%80%90GLUE-Web-Resource)**
+
+
+## Reference
+
+1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
+2. **[Mode Non-Specific Commands](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands)**
+3. **[Module Type Reference](http://glue-tools.cvr.gla.ac.uk/#/moduleReference)**
+
+
