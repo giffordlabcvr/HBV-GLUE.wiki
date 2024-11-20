@@ -3,7 +3,7 @@
 1. **[Home](https://github.com/giffordlabcvr/HBV-GLUE/wiki)**
 2. **[[Background]]**
 3. **[[Requirements]]**
-4. **[[Docker Installation]]
+4. **[[Docker Installation]]**
 5. **[Native Installation](http://HBV-glue.cvr.gla.ac.uk/#/aboutGlueProject)**
 
 ## GLUE Concepts
