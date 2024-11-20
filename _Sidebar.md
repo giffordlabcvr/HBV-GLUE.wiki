@@ -16,10 +16,9 @@
 5. **[[Variations]]**
 6. **[[Scripting Layer]]**
 
-## HBV Core Project
+## HBV GLUE Project Family
 
-1. **[[Overview]]**
-2. **[Database Schema](https://github.com/giffordlabcvr/HBV-GLUE/wiki/Database-Schema-Extensions)**
+1. **[[Core Project]]**
 3. **[[Genome Features]]**
 4. **[[Sequence Data]]**
 5. **[[Phylogenetic Trees]]**
