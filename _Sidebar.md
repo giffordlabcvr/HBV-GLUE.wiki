@@ -20,7 +20,7 @@
 ## HBV GLUE Core Project
 
 1. **[[Project Settings]]**
-2. **[Schema Extensions]**
+2. **[Schema Extensions](https://github.com/giffordlabcvr/HBV-GLUE/wiki/HBV%E2%80%90GLUE-Schema-Extensions)**
 3. **[[Sequences and Alignments]]**
 
 ## Reference
