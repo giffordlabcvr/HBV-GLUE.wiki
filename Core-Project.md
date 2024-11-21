@@ -1,8 +1,8 @@
 ## Project Settings
 
-Project settings tailor the analysis and handling of hepatitis B virus (HBV) sequence data in HBV-GLUE by defining how sequences are processed, translated, and normalized within the project. The **HBV-GLUE Core Project** settings are defined **[here](https://github.com/giffordlabcvr/HBV-GLUE/blob/master/glue/hbvProjectSettings.glue)**.
+Project settings tailor the analysis and handling of hepatitis B virus (HBV) sequence data in HBV-GLUE by defining how sequences are processed, translated, and normalized within the project.
 
-Project settings used in HBV-GLUE:
+The **HBV-GLUE** settings are defined **[in this project build file](https://github.com/giffordlabcvr/HBV-GLUE/blob/master/glue/hbvProjectSettings.glue)**, as follows:
 
 #### **1\. Ignore Nucleotide Sequence Hyphens**
 
@@ -32,12 +32,19 @@ Project settings used in HBV-GLUE:
 #### **6\. Project Versioning**
 
 -   **Setting:** `project-version` = `0.1.11`
--   **Description:** Identifies the version of the HBV-GLUE core project. Versioning is critical for ensuring reproducibility, compatibility, and clear documentation of updates to the project.
+-   **Description:** Identifies the version of the HBV-GLUE core project. 
 
+<br>
+
+* * * * *
 
 ## Schema Extensions
 
 Project specific schema extensions are defined **[here](https://github.com/giffordlabcvr/HBV-GLUE/blob/master/glue/hbvSchemaExtensions.glue)**.
+
+<br>
+
+* * * * *
 
 ## Reference Sequence Data
 
