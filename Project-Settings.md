@@ -1,4 +1,4 @@
-Project settings tailor the analysis and handling of hepatitis B virus (HBV) sequence data in HBV-GLUE by defining how sequences are processed, translated, and normalized within the project.
+Project settings tailor the analysis and handling of HBV sequence data in HBV-GLUE by defining how sequences are processed, translated, and normalized within the project.
 
 The **HBV-GLUE** settings are defined **[in this project build file](https://github.com/giffordlabcvr/HBV-GLUE/blob/master/glue/hbvProjectSettings.glue)**, as follows:
 
