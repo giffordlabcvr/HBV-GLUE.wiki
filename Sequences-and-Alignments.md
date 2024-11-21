@@ -1,14 +1,16 @@
 ## Reference Sequence Data
 
+
+
+### Reference Sequences
+
 **HBV-GLUE** contains reference sequences for HBV subtypes and genotypes.
 
 Sequences are in GenBank XML format and are contained in **[this directory](https://github.com/giffordlabcvr/HBV-GLUE/tree/master/sources)**.
 
 Reference sequences are defined in **[this csv file](https://github.com/giffordlabcvr/HBV-GLUE/blob/master/tabular/hbvReferenceGenotypes.csv)**.
 
-### Reference Sequences
-
-The **HBV-GLUE Core Project** organizes its reference sequences hierarchically, reflecting the taxonomic structure of hepatitis B virus (HBV) into species, genotypes, and subgenotypes. These reference sequences serve as the backbone for alignment-based analyses, phylogenetics, and genotyping, ensuring consistency and reproducibility across studies. Below is an overview of the reference sequence organization:
+Reference sequences are organised hierarchically, reflecting the taxonomic structure of hepatitis B virus (HBV) into species, genotypes, and subgenotypes. These reference sequences serve as the backbone for alignment-based analyses, phylogenetics, and genotyping, ensuring consistency and reproducibility across studies. Below is an overview of the reference sequence organization:
 
 * * * * *
 
