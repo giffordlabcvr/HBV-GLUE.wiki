@@ -4,7 +4,7 @@
 2. **[[Background]]**
 3. **[[Requirements]]**
 4. **[[Docker Installation]]**
-5. **[Native Installation](http://HBV-glue.cvr.gla.ac.uk/#/aboutGlueProject)**
+5. **[[Native Installation]]**
 6. **[[Usage Overview]]**
 
 ## GLUE Concepts
