@@ -22,17 +22,6 @@
 2. **[[NCBI Extension]]**
 3. **[[Drug Resistance Extension]]**
 
-## Usage
-
-1. **[[Interacting with Projects]]**
-2. **[[Genotyping Tools]]**
-3. **[[Deep Sequencing Data Analysis]]**
-
-## Web UI
-
-1. **[About the Web Version](https://github.com/giffordlabcvr/HBV-GLUE/wiki/HBV%E2%80%90GLUE-Web-Resource)**
-
-
 ## Reference
 
 1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
