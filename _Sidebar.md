@@ -12,9 +12,10 @@
 1. **[Project Data Model](https://github.com/giffordlabcvr/HBV-GLUE/wiki/Core-Schema)**
 2. **[[Command Layer]]**
 3. **[[Schema Extensions]]**
-4. **[Alignment Tree Concept](https://github.com/giffordlabcvr/HBV-GLUE/wiki/Alignment-Tree)**
-5. **[[Variations]]**
-6. **[[Scripting Layer]]**
+4. **[[Modules]]**
+5. **[Alignments](https://github.com/giffordlabcvr/HBV-GLUE/wiki/Alignment-Tree)**
+6. **[[Variations]]**
+7. **[[Scripting Layer]]**
 
 ## HBV GLUE Project Family
 
