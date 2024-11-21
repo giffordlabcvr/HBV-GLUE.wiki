@@ -40,7 +40,9 @@ The **HBV-GLUE** settings are defined **[in this project build file](https://git
 
 ## Schema Extensions
 
-The **HBV-GLUE Core Project** includes schema extensions to tailor the GLUE data model for hepatitis B virus (HBV) genomic analysis, defined defined **[here](https://github.com/giffordlabcvr/HBV-GLUE/blob/master/glue/hbvSchemaExtensions.glue)**. These extensions expand the standard GLUE schema by introducing new fields and relationships, enhancing the ability to store, analyze, and interpret HBV-specific sequence and metadata. Below is an overview of the key extensions:
+The **HBV-GLUE Core Project** includes schema extensions to tailor the GLUE data model for hepatitis B virus (HBV) genomic analysis, defined **[in this project build file](https://github.com/giffordlabcvr/HBV-GLUE/blob/master/glue/hbvSchemaExtensions.glue)**.
+
+These extensions expand the standard GLUE schema by introducing new fields and relationships, enhancing the ability to store, analyze, and interpret HBV-specific sequence and metadata. Below is an overview of the key extensions:
 
 * * * * *
 
