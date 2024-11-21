@@ -1,6 +1,3 @@
-Offline HBV-GLUE
-----------------
-
 A certain level of Unix command-line computing experience is required to install HBV-GLUE 'natively' (i.e. not by using Docker). 
 
 A working installation of offline HBV-GLUE is capable of a broad range of analysis functions. A couple are given below; 
