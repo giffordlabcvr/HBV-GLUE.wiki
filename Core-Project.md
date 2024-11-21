@@ -14,7 +14,7 @@ The **HBV-GLUE** settings are defined **[in this project build file](https://git
 -   **Setting:** `translate-beyond-possible-stop` = `true`
 -   **Description:** Enables translation of nucleotide sequences past ambiguous codons (e.g., `NNN`) that might represent a possible stop codon. This setting is useful for sequences with uncertain or incomplete data, ensuring continuity in protein translations.
 
-#### **3\. Translate Beyond Definite Stop Codons**a
+#### **3\. Translate Beyond Definite Stop Codons**
 
 -   **Setting:** `translate-beyond-definite-stop` = `true`
 -   **Description:** Allows translation of nucleotide sequences beyond known stop codons. This feature is essential for exploring downstream open reading frames (ORFs) and non-standard translation scenarios in HBV.
