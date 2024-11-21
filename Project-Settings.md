@@ -1,6 +1,6 @@
-Project settings tailor the analysis and handling of HBV sequence data in HBV-GLUE by defining how sequences are processed, translated, and normalized within the project.
+Project settings tailor the analysis and handling of sequence data within GLUE projects by defining how sequences are processed, translated, and normalized.
 
-The **HBV-GLUE** settings are defined **[in this project build file](https://github.com/giffordlabcvr/HBV-GLUE/blob/master/glue/hbvProjectSettings.glue)**, as follows:
+The **HBV-GLUE** project settings are defined **[in this project build file](https://github.com/giffordlabcvr/HBV-GLUE/blob/master/glue/hbvProjectSettings.glue)**, as follows:
 
 #### **1\. Ignore Nucleotide Sequence Hyphens**
 
