@@ -79,10 +79,6 @@ The `member_floc_note` table includes the following:
 
 A standardized schema extension for country and region information (`m49SchemaExtension`) is included, linking sequences to standardized country codes through a `MANY_TO_ONE` relationship. This enables geographic metadata to be incorporated into analyses with consistency and interoperability.
 
-* * * * *
-
-These schema extensions allow **HBV-GLUE** to manage a wide range of HBV sequence data and metadata, supporting in-depth analyses such as genotyping, phylogenetics, and temporal and geographic mapping. By incorporating these customizations, the project ensures that HBV-specific requirements are fully addressed while leveraging GLUE's powerful data management framework.
-
 <br>
 
 * * * * *
