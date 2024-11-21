@@ -17,11 +17,11 @@
 6. **[[Variations]]**
 7. **[[Scripting Layer]]**
 
-## HBV GLUE Project Family
+## HBV GLUE Core Project
 
-1. **[[Core Project]]**
-2. **[[NCBI Extension]]**
-3. **[[Drug Resistance Extension]]**
+1. **[[Project Settings]]**
+2. **[[Schema Extensions]]**
+3. **[[Sequences and Alignments]]**
 
 ## Reference
 
