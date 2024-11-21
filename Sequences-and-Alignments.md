@@ -1,7 +1,3 @@
-## Reference Sequence Data
-
-
-
 ### Reference Sequences
 
 **HBV-GLUE** contains reference sequences for HBV subtypes and genotypes.
