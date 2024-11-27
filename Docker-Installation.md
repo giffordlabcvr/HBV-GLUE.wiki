@@ -17,6 +17,7 @@ GLUE is packaged into two Docker images:
    
 Make sure you have Docker installed on your machine. Instructions for installing Docker can be found [here](https://docs.docker.com/get-docker/).
 
+* * * * *
 
 ### 2. Set Up the `gluetools-mysql` Container
 
@@ -34,6 +35,8 @@ docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:lat
 > [!NOTE]
 > The container was started in detached mode, and will run in the background as a daemon.  This will provide GLUE with its persistent database storage inbetween GLUE sessions.
 
+* * * * *
+
 ### 3\. Install the HBV-GLUE Project
 
 Now install the pre-built HBV-GLUE dataset into the `gluetools-mysql` container. 
@@ -49,6 +52,8 @@ To install the database with all NCBI sequences included:
 ```
 docker exec gluetools-mysql installGlueProject.sh ncbi_hbv_glue
 ```
+
+* * * * *
 
 ### 4\. Start a GLUE Shell Session
 
