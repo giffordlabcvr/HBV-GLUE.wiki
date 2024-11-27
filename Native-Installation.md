@@ -9,18 +9,27 @@ A working installation of offline HBV-GLUE is capable of a broad range of analys
 
 Please post a question on the [GLUE support forum](https://groups.google.com/forum/#!forum/glue-support) with any questions or queries about offline HBV-GLUE
 
-### Install the GLUE engine
+
+* * * * *
+
+## Install the GLUE engine
 
 Please follow the [native installation instructions](http://glue-tools.cvr.gla.ac.uk/#/installation) on the GLUE website. The BLAST+, MAFFT and RAxML integration steps are required for most uses of Offline HBV-GLUE.
 
-### Download an HBV-GLUE project build
+
+* * * * *
+
+## Download an HBV-GLUE project build
 
 There are two alternative builds for Offline HBV-GLUE. The smaller build includes the minimum set of packages for genotyping. The larger build also includes the NCBI-HBV-GLUE extension, i.e. HBV sequences derived from the NCBI nucleotide database and their metadata.
 
 | **HBV-GLUE core project** | Download [hbv_glue.sql.gz](http://hbv-glue.cvr.gla.ac.uk/hbv_glue_dbs/hbv_glue.sql.gz) |
 | **HBV-GLUE core project + NCBI-HBV-GLUE extension** | Download [ncbi_hbv_glue.sql.gz](http://hbv-glue.cvr.gla.ac.uk/hbv_glue_dbs/ncbi_hbv_glue.sql.gz) |
 
-### Install the project build into the GLUE database
+
+* * * * *
+
+## Install the project build into the GLUE database
 
 **Warning:** This step will overwrite any data currently in the GLUE database.
 
@@ -47,7 +56,7 @@ Projects found: 1
 
 ```
 
-### Check that the MAFFT, RAxML and BLAST+ integrations are working correctly
+## Check that the MAFFT, RAxML and BLAST+ integrations are working correctly
 
 We will use the `hbvMaxLikelihoodGenotyper` module within HBV-GLUE to assign a genotype and subgenotype for a sequence in a FASTA file. This will validate that MAFFT and RAxML are integrated and working correctly.
 
