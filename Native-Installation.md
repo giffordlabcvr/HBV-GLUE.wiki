@@ -23,8 +23,8 @@ Please follow the [native installation instructions](http://glue-tools.cvr.gla.a
 
 There are two alternative builds for Offline HBV-GLUE. The smaller build includes the minimum set of packages for genotyping. The larger build also includes the NCBI-HBV-GLUE extension, i.e. HBV sequences derived from the NCBI nucleotide database and their metadata.
 
-| **HBV-GLUE core project** | Download [hbv_glue.sql.gz](http://hbv-glue.cvr.gla.ac.uk/hbv_glue_dbs/hbv_glue.sql.gz) |
-| **HBV-GLUE core project + NCBI-HBV-GLUE extension** | Download [ncbi_hbv_glue.sql.gz](http://hbv-glue.cvr.gla.ac.uk/hbv_glue_dbs/ncbi_hbv_glue.sql.gz) |
+-   **HBV-GLUE core project**: Download [hbv_glue.sql.gz](http://hbv-glue.cvr.gla.ac.uk/hbv_glue_dbs/hbv_glue.sql.gz)
+-   **HBV-GLUE core project + NCBI-HBV-GLUE extension**: Download [ncbi_hbv_glue.sql.gz](http://hbv-glue.cvr.gla.ac.uk/hbv_glue_dbs/ncbi_hbv_glue.sql.gz)
 
 
 * * * * *
