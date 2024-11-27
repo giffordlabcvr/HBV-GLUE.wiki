@@ -5,7 +5,7 @@ These extensions expand the standard GLUE schema by introducing new fields and r
 Below is an overview of the key extensions:
 
 
-#### **1\. Sequence Table Extensions**
+### **1\. Sequence Table Extensions**
 
 The `sequence` table has been extended with a range of fields to capture both GenBank-derived metadata and analysis-specific annotations. Key additions include:
 
@@ -15,20 +15,20 @@ The `sequence` table has been extended with a range of fields to capture both Ge
 -   **Sequence Transformations:** The `rotation` and `reverse_complement` fields document transformations (e.g., rotation for circular genomes and reverse-complementing sequences) applied during preprocessing.
 -   **Custom Attributes:** Fields like `patent_related` and `exclude_from_almt_tree` allow for project-specific curation of sequences.
 
-#### **2\. Alignment Table Extensions**
+### **2\. Alignment Table Extensions**
 
 The `alignment` table is extended with fields to support phylogenetic and hierarchical organization of HBV sequences:
 
 -   **`clade_category` and `minimal_name`:** Capture hierarchical clade information for phylogenetic analysis.
 -   **`phylogeny`:** Stores phylogenetic trees directly within the database for alignment-based analyses.
 
-#### **3\. Member Feature Location Notes**
+### **3\. Member Feature Location Notes**
 
 The `member_floc_note` table includes the following:
 
 -   **`ref_nt_coverage_pct`:** Tracks the percentage coverage of reference nucleotides for specific feature locations in member sequences.
 
-#### **4\. Country Schema Integration**
+### **4\. Country Schema Integration**
 
 A standardized schema extension for country and region information (`m49SchemaExtension`) is included, linking sequences to standardized country codes through a `MANY_TO_ONE` relationship. This enables geographic metadata to be incorporated into analyses with consistency and interoperability.
 
