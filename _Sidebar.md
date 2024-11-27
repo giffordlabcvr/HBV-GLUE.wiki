@@ -11,7 +11,7 @@
 
 1. **[[Project Settings]]**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/HBV-GLUE/wiki/HBV%E2%80%90GLUE-Schema-Extensions)**
-3. **[[Sequences and Alignments]]**
+3. **[[Project Data]]**
 4. **[[Genotyping Tools]]**
 
 * * * * *
