@@ -8,6 +8,8 @@ Projects are loaded into the GLUE "engine," forming a relational database that r
 
 This **HBV-GLUE** project contains HBV feature definitions, annotated reference sequences for all HBV genotypes and subtypes, and heirarchically ordered multiple sequence alignments.
 
+## Extension Projects
+
 It can be extended with additional layers, also openly available via GitHub, including:
 
   - **[NCBI-HBV-GLUE](https://github.com/giffordlabcvr/NCBI-HBV-GLUE)**: extends HBV-GLUE through the incorporation of all HBV sequence data published in NCBI GenBank.
