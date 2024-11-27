@@ -1,4 +1,4 @@
-### Reference Sequences
+## Reference Sequences
 
 **HBV-GLUE** contains reference sequences for HBV subtypes and genotypes.
 
@@ -8,11 +8,11 @@ Reference sequences are defined in **[this csv file](https://github.com/giffordl
 
 * * * * *
 
-### Alignment Tree
+## Alignment Tree
 
 Reference sequences are organised hierarchically, via GLUE's **[alignment tree](https://github.com/giffordlabcvr/HBV-GLUE/wiki/Alignment-Tree)** data structure. The hierarchy reflects the taxonomic structure of hepatitis B virus (HBV) into species, genotypes, and subgenotypes. These reference sequences serve as the backbone for alignment-based analyses, phylogenetics, and genotyping, ensuring consistency and reproducibility across studies. Below is an overview of the reference sequence organization:
 
-#### **1\. Master Alignment**
+### **1\. Master Alignment**
 
 -   **Name:** `AL_MASTER`
 -   **Display Name:** Hepatitis B Virus
@@ -20,7 +20,7 @@ Reference sequences are organised hierarchically, via GLUE's **[alignment tree](
 -   **Constraining Reference Sequence:** `NC_003977`\
     This alignment serves as the overarching framework for HBV genomic data and includes all genotypes and subgenotypes as child alignments.
 
-#### **2\. Genotype Alignments**
+### **2\. Genotype Alignments**
 
 The master alignment is subdivided into child alignments representing HBV genotypes (e.g., A, B, C), each with a constraining reference sequence. For example:
 
@@ -28,7 +28,7 @@ The master alignment is subdivided into child alignments representing HBV genoty
 -   **Genotype B (`AL_B`)**: Constraining reference: `GU815637`
 -   **Genotype C (`AL_C`)**: Constraining reference: `GQ377617`
 
-#### **3\. Subgenotype Alignments**
+### **3\. Subgenotype Alignments**
 
 Each genotype is further subdivided into alignments representing subgenotypes, with specific reference sequences for finer resolution. For example:
 
@@ -41,7 +41,7 @@ Each genotype is further subdivided into alignments representing subgenotypes, w
     -   Subgenotype C6: Reference: `EU670263`
     -   Subgenotype C10: Reference: `KJ173333`
 
-#### **4\. Additional Genotypes**
+### **4\. Additional Genotypes**
 
 -   **Genotype E (`AL_E`):** Single constraining reference: `GQ161817`
 -   **Genotype G (`AL_G`):** Single constraining reference: `AB056513`
@@ -49,7 +49,7 @@ Each genotype is further subdivided into alignments representing subgenotypes, w
 -   **Genotype J (`AL_J`):** Single constraining reference: `AB486012`
 
 
-#### **5\. Role of Reference Sequences**
+### **5\. Role of Reference Sequences**
 
 Reference sequences are curated from publicly available databases and assigned to alignments based on their role in defining HBV genotypes and subgenotypes. They are used for:
 
