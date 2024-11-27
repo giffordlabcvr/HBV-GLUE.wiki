@@ -1,4 +1,4 @@
-## Background
+## Hepatitis B Virus
 
 Hepatitis B virus (HBV), a member of the *Orthohepadnavirus* genus of the *[Hepadnaviridae](https://ictv.global/report/chapter/hepadnaviridae/hepadnaviridae)* family, is a major global health concern, causing both acute and chronic liver disease. With a circular, partially double-stranded DNA genome of approximately 3.2 kb, HBV replicates via reverse transcription, a unique feature among DNA viruses. It is highly infectious and transmitted through blood, sexual contact, and from mother to child during childbirth. Chronic HBV infection is a leading cause of liver cirrhosis and hepatocellular carcinoma (HCC), contributing to an estimated 820,000 deaths per year worldwide. The virus displays significant genetic diversity, classified into at least nine genotypes (A-I) and several subgenotypes, which exhibit distinct geographical distributions and are associated with different clinical outcomes and responses to treatment.
 
