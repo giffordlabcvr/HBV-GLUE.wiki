@@ -15,7 +15,7 @@ The **HBV-GLUE** project settings are defined **[in this project build file](htt
 #### **3\. Translate Beyond Definite Stop Codons**
 
 -   **Setting:** `translate-beyond-definite-stop` = `true`
--   **Description:** Allows translation of nucleotide sequences beyond known stop codons. This feature is essential for exploring downstream open reading frames (ORFs) and non-standard translation scenarios in HBV.
+-   **Description:** Allows translation of nucleotide sequences beyond known stop codons. This feature is essential for exploring downstream open reading frames (ORFs) and non-standard translation scenarios.
 
 #### **4\. Sequence Reverse Complement Tracking**
 
